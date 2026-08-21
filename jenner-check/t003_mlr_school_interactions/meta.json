@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_mlr_school_interactions",
+  "source_file": "MLR_school.sas",
+  "source_blob_sha": "bfd8e2f79c6364982762532a5055efaad6f80600",
+  "source_commit": "d69da1c7e7cefce0a075178c698354ed5083a02d",
+  "notes": "Standardizing predictors, building interaction terms, and the partial-regression residuals used later for partial regression plots (lines 63-125 of the original): PROC REG with VIF/influence, PROC PRINT of the fitted diagnostics, PROC STANDARD, interaction-term construction in DATA steps, six chained PROC REG partial-regression steps, and two PROC CORR calls over the expanded variable set. Original loaded Imputed_school.csv via FILENAME + PROC IMPORT from the author's SAS OnDemand home folder (/home/u63548264/...); substituted with a 25-row inline datalines sample (college_career_rate, graduation_rate, attendance_rate, pct_stu_safe, pct_stu_enough_variety) built from the value ranges implied by the repo's own School.csv.xlsx summary table. The PROC PRINT's DATA= was made explicit (school_out2, the dataset it always implicitly meant) to work around a separately-filed Jenner engine bug (set/ test 468304) where PROC REG's OUTPUT dataset isn't tracked as the SAS _LAST_/SYSLAST default; no PROC option, model spec, or printed value changed."
+}

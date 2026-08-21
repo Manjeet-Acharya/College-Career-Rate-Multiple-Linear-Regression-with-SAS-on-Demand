@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_mlr_school_selection",
+  "source_file": "MLR_school.sas",
+  "source_blob_sha": "bfd8e2f79c6364982762532a5055efaad6f80600",
+  "source_commit": "d69da1c7e7cefce0a075178c698354ed5083a02d",
+  "notes": "Model selection: PROC REG SELECTION=ADJRSQ/CP/AIC/SBC best-subset search (author's own START=/STOP=/BEST= options), SELECTION=BACKWARD, SELECTION=STEPWISE, and the two candidate 'final' models the author picked from the selection output (lines 79-119 setup + 272-323 selection, of the original). Original loaded Imputed_school.csv via FILENAME + PROC IMPORT from the author's SAS OnDemand home folder (/home/u63548264/...); substituted with a 25-row inline datalines sample built from the value ranges implied by the repo's own School.csv.xlsx summary table. The full best-subset sweep in the original repeats the same PROC REG call once per subset size (START=1..9, each STOP=N); this bundle keeps START=1 STOP=1 and the summary START=1 STOP=10 call verbatim and drops the seven identical intermediate calls (N=2..9, each byte-identical except the N) to fit the hosted API's per-run time budget -- every PROC option, model spec, and technique (best-subset, backward, stepwise, final model fit) is the author's own, unmodified."
+}

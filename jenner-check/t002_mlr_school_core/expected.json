@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-21T04:25:00Z",
+  "_captured_run_id": "r_4f952c99d1634f55acfb39b658a4387f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote imputed_school (25 rows, 5 columns).",
+    "NOTE: PROC SGSCATTER data=imputed_school",
+    "NOTE: PROC REG data=imputed_school",
+    "NOTE: Output dataset school_out written.",
+    "NOTE: DATA school_BP"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

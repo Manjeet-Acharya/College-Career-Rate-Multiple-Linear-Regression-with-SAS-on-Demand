@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_slr_school",
+  "source_file": "SLR_school.sas",
+  "source_blob_sha": "a562f66fffd28e87500d2a1facc355c68745f8db",
+  "source_commit": "d69da1c7e7cefce0a075178c698354ed5083a02d",
+  "notes": "Simple linear regression of college_career_rate on graduation_rate: PROC CONTENTS, PROC GPLOT scatter, PROC CORR, PROC MEANS, PROC REG (fitted model + residual output), overlay fit plot, PROC UNIVARIATE, PROC RANK normal scores, three residual diagnostic plots, and a Breusch-Pagan-style regression of squared residuals on the predictor. Original loaded school.csv via FILENAME + PROC IMPORT from the author's SAS OnDemand home folder (/home/u63548264/...); substituted with a 25-row inline datalines sample (college_career_rate, graduation_rate) built from the value ranges implied by the repo's own School.csv.xlsx summary table. Two `run;` statements were added to close open PROC REG run-groups before the following GOPTIONS/AXIS statements -- a step-boundary-only change (works around a Jenner engine bug filed separately, see set/ test 468302) with no effect on any PROC option, model spec, or output values. All PROC logic, options, and variable names are the author's own."
+}
