@@ -1,0 +1,68 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA imputed_school
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote imputed_school (25 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGSCATTER data=imputed_school
+
+NOTE: PROC SGSCATTER output written to: ./ods_output/sgscatter.svg
+NOTE: PROC CORR data=imputed_school
+
+NOTE: PROC REG data=imputed_school
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: Output dataset school_out written.
+NOTE: PROC RANK data=school_out out=enrm
+
+
+NOTE: Read 25 rows from school_out.
+NOTE: Wrote enrm (25 rows, 12 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA school_new
+
+
+NOTE: Read 25 rows from school_out.
+NOTE: Read 25 rows from enrm.
+NOTE: Wrote school_new (25 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CORR data=school_new
+
+NOTE: PROC GPLOT data=school_new
+
+NOTE: ODS plot written: gplot_basic.spec.json
+NOTE: PROC GPLOT data=school_new
+
+NOTE: ODS plot written: gplot_basic.spec.json
+NOTE: DATA school_BP
+
+
+NOTE: Read 25 rows from imputed_school.
+NOTE: Read 25 rows from school_out.
+NOTE: Wrote school_BP (25 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REG data=school_BP
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.

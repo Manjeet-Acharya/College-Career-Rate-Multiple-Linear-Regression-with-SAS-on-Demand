@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-21T04:20:00Z",
+  "_captured_run_id": "r_94e56c03833f497bbc08c63b03f9afb0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote SCHOLL (25 rows, 2 columns).",
+    "NOTE: PROC REG data=SCHOLL",
+    "NOTE: Output dataset school_forever written.",
+    "NOTE: PROC RANK data=school_forever out=enrm",
+    "NOTE: DATA calcBP"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_mlr_school_core",
+  "source_file": "MLR_school.sas",
+  "source_blob_sha": "bfd8e2f79c6364982762532a5055efaad6f80600",
+  "source_commit": "d69da1c7e7cefce0a075178c698354ed5083a02d",
+  "notes": "Core multiple-regression workflow (lines 1-61 of the original): PROC SGSCATTER predictor matrix, PROC CORR, the full 4-predictor PROC REG model with VIF/SS1/influence diagnostics and residual output, PROC RANK normal scores, two residual diagnostic PROC GPLOTs, and a Breusch-Pagan-style regression of squared residuals on all four predictors. Original loaded Imputed_school.csv via FILENAME + PROC IMPORT from the author's SAS OnDemand home folder (/home/u63548264/...); substituted with a 25-row inline datalines sample (college_career_rate, graduation_rate, attendance_rate, pct_stu_safe, pct_stu_enough_variety) built from the value ranges implied by the repo's own School.csv.xlsx summary table. No PROC options, model specs, or statement order changed; this section had no run-group/global-statement boundary issue (each open PROC REG is followed by a new PROC, not a global statement) so no engine bug applies here."
+}
